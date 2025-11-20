@@ -22,7 +22,7 @@ jobs:
         with:
           name: extension
           path: watch-and-open-*.vsix
-          retention-dats: 30
+          retention-days: 30
       - name: Create Release
         id: create_release
         uses: ncipollo/release-action@v1
