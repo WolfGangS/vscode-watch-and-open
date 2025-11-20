@@ -1,0 +1,20 @@
+// Place your settings in this file to overwrite default and user settings.
+{
+    "files.exclude": {
+        "out": false, // set this to true to hide the "out" folder with the compiled JS files
+        "dist": false // set this to true to hide the "dist" folder with the compiled JS files
+    },
+    "search.exclude": {
+        "out": true, // set this to false to include "out" folder in search results
+        "dist": true // set this to false to include "dist" folder in search results
+    },
+    // Turn off tsc task auto detection since we have the necessary tasks as npm scripts
+    "typescript.tsc.autoDetect": "off",
+    "luau-lsp.types.definitionFiles": {
+        "sl-slua": "/home/wolfgang/projects/sl/vscode/watch-and-open/.vscode/sl-vscode-edit/slua_default.d.luau"
+    },
+    "luau-lsp.types.documentationFiles": [
+        "/home/wolfgang/projects/sl/vscode/watch-and-open/.vscode/sl-vscode-edit/slua_default.docs.json"
+    ],
+    "luau-lsp.platform.type": "standard"
+}
