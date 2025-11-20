@@ -10,11 +10,4 @@
     },
     // Turn off tsc task auto detection since we have the necessary tasks as npm scripts
     "typescript.tsc.autoDetect": "off",
-    "luau-lsp.types.definitionFiles": {
-        "sl-slua": "/home/wolfgang/projects/sl/vscode/watch-and-open/.vscode/sl-vscode-edit/slua_default.d.luau"
-    },
-    "luau-lsp.types.documentationFiles": [
-        "/home/wolfgang/projects/sl/vscode/watch-and-open/.vscode/sl-vscode-edit/slua_default.docs.json"
-    ],
-    "luau-lsp.platform.type": "standard"
 }
